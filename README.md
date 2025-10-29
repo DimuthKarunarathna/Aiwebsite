@@ -6,7 +6,7 @@ This repository contains the source code for the Technova AI Assistant website.
 
 Check out a screen recording of the website in action:
 
-[Watch the Demo](demo/page.mp4)
+[Watch the Demo](demo/page-ezgif.com-video-to-gif-converter.gif)
 
 *Note: The video above is stored in the repository. You may need to download it to view it.*
 
